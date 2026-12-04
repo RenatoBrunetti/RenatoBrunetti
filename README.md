@@ -86,7 +86,7 @@ I use AI tools to support implementation, research, and solution design, while r
 
 ## ★   Languages
 
-Portuguese (native) · English (advanced) · Spanish (intermediate) · Italian (basic)
+🇧🇷 Portuguese (native) · 🇺🇸 English (advanced) · 🇪🇸 Spanish (intermediate) · 🇮🇹 Italian (basic)
 
 ## ★   Get in Touch
 
