@@ -27,6 +27,16 @@ If you’d like to know more about my experience, feel free to check out my **[L
 
 <table style="border-collapse:collapse;">
   <tr>
+    <td width="80" align="center">
+      <a href="https://fazbolao.com.br">
+        <img src="./assets/fazbolao-logo.png" width="80" />
+      </a>
+    </td>
+    <td>
+      <a href="https://fazbolao.com.br">FazBolão</a> – a free web platform I conceived and engineered from the ground up to bring transparency, privacy, and simplicity to group lottery pools (<em>bolões</em>). Designed with zero financial intermediation, it automates pro-rata share calculations, peer-to-peer Pix tracking, LGPD-compliant participant masking, and batch ticket checking across Brazilian lotteries.
+    </td>
+  </tr>
+  <tr>
     <td width="80" align="center"><img src="./assets/brunetti-gorup-logo.jpg" width="80" /></td>
     <td><a href="https://www.brunetti.dev" target="_blank">Brunetti Group</a> – a side project I run with my brother, <a href="https://github.com/fcbrunetti" target="_blank">Fabio Brunetti</a>. It’s our playground for experimenting with backend architecture, systems design, and developer experience. We use it to prototype ideas, break things, learn fast, and occasionally turn those experiments into something useful.</td>
   </tr>
